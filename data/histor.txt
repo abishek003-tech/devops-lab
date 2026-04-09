@@ -1,0 +1,95 @@
+    1  Abi
+    2  hi
+    3  abi
+    4  Abi
+    5  username
+    6  exit
+    7  sudo -i
+    8  OS
+    9  ls
+   10  sls
+   11  ls -a
+   12  ls -la
+   13  ls -lah
+   14  who
+   15  ls -l
+   16  sudo -i
+   17  apt-get update
+   18  apt-get install apache2
+   19  service apache2 status
+   20  service apache2 stop
+   21  service apache2 status
+   22  service apache2 start
+   23  service apache2 status
+   24  service apache2 reload
+   25  cd /var/www/html
+   26  history
+   27  git --version
+   28  ls -la
+   29  ls
+   30  22sep25
+   31  22sep25 ls -la
+   32  mkdir 22sep25
+   33  ls -la
+   34  ls
+   35  touch 22sep25
+   36  abi@25
+   37  touch 22sep25
+   38  mkdir 22sep25
+   39  -/22sep25# ls -la
+   40  cd 22sep25
+   41  ls -la
+   42  status
+   43  ls
+   44  vim index.html
+   45  git status
+   46  cls
+   47  ls
+   48  lsla
+   49  uname -a
+   50  whoami
+   51  mkdir data
+   52  cd data/
+   53  vi hello.txt
+   54  ls
+   55  pwd
+   56  vi hello.txt
+   57  sudo apt-get install vim
+   58  vi hello.txt
+   59  vi hello.txt 
+   60  vi demo
+   61  ls
+   62  vi demo ls
+   63  vi Hyt.py
+   64  vi hello.txt 
+   65  ls
+   66  nano test.txt
+   67  ls
+   68  touch fake.txt
+   69  ls
+   70  rm fake.txt
+   71  ls
+   72  rm *.txt
+   73  ls
+   74  vi hello.txt
+   75  cat hello.txt 
+   76  ls
+   77  rm *
+   78  ls
+   79  vi hello.txt
+   80  cat hello.txt 
+   81  mv hello.txt demon
+   82  ls
+   83  echo "abishek">> n_abi.txt
+   84  ls
+   85  cat n_abi.txt 
+   86  cp demon >> n_abi.txt 
+   87  cp n_abi.txt >> demon
+   88  eco "abi" >> n_abi.txt
+   89  ls
+   90  cat n_abi.txt 
+   91  vi n_abi.txt
+   92  eco "demmmm" >> n_abi.txt
+   93  echo "demmmm" >> n_abi.txt 
+   94  cat n_abi.txt 
+   95  history >> histor.txt
